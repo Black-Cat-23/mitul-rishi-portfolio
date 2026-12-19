@@ -1,0 +1,8 @@
+.inspect/
+.impeccable/
+.taste-skill/
+artifacts/
+*.md
+*.tsbuildinfo
+.env*
+public/story/mitul.png
